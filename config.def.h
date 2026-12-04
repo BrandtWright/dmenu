@@ -24,6 +24,9 @@ static unsigned int lines      = 0;
  */
 static const char worddelimiters[] = " ";
 
+/* -bw option; width of the border, in the selection's background colour */
+static unsigned int border_width = 0;
+
 /* X resources to load at startup; the command line's options come after */
 static const XResPref resources[] = {
 	/* name                  type     address */
