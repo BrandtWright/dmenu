@@ -21,3 +21,15 @@ static unsigned int lines      = 0;
  * for example: " /?\"&[]"
  */
 static const char worddelimiters[] = " ";
+
+/* X resources to load at startup; the command line's options come after */
+static const XResPref resources[] = {
+	/* name                  type     address */
+	{ "dmenu.font",          STRING,  &fonts[0] },
+	{ "dmenu.foreground",    STRING,  &colors[SchemeNorm][ColFg] },
+	{ "dmenu.background",    STRING,  &colors[SchemeNorm][ColBg] },
+	{ "dmenu.selforeground", STRING,  &colors[SchemeSel][ColFg] },
+	{ "dmenu.selbackground", STRING,  &colors[SchemeSel][ColBg] },
+	{ "dmenu.outforeground", STRING,  &colors[SchemeOut][ColFg] },
+	{ "dmenu.outbackground", STRING,  &colors[SchemeOut][ColBg] },
+};
